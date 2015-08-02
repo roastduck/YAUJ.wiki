@@ -17,3 +17,8 @@ _例如：_
 相对误差改为
 
     if (diff_ret["max_rel_diff"]>0.0001)
+
+##如何在编译时开启O2开关
+将compile函数的第五个参数赋为true（默认为false），例如
+
+    compile(range(0,3),submission["SRC"],"SRC","EXE",true);
